@@ -1,0 +1,3 @@
+22 cycles passed at 9.9 ns (100 ps uniform gate delay model).
+Max observed final output transition: 4.2 ns (model only).
+Not a measured CMOS delay, power or sign-off result.

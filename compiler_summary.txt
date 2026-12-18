@@ -1,0 +1,14 @@
+Compiler evidence supplied by the project author (excerpt, not a new compiler run):
+---(Compiler starts)---(12:05:17 AM)---
+# Line 3, module ALU8 starts
+# Line 3, 30 I/Os in ALU8
+# Line 4, store 19 inputs
+# Line 5, store 11 outputs
+# End of module ALU8
+------("ALU8" module routing, 1179 wires)----
+------("ALU8" IO routing, 136 wires)----
+# Scan Clocks and Pwl
+Layout width=632µm, height=231µm
+--(Compiler End - No error)---(12:05:31 AM)---
+Intermediate routing lines omitted.
+Bounding footprint: 632 * 231 = 145992 um^2 = 0.145992 mm^2.
